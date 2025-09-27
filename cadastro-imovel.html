@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Cadastro do Imóvel</title>
+</head>
+<body>
+    <header>
+        <div class="container topo">
+            <img src="img/lendo.jpg" alt="snoopy lendo" style="width: 55px; border-radius: 50px; margin-right: 10px;">
+            <h1 style="margin-right: 8px;">Imóvel</h1>
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <div class="caixa">
+                <h2>Cadastro do imóvel</h2>
+                <form class="form" action="#" method="post">
+                    <div class="form-grid-2">
+
+                        <div>
+                            <label for="cod">Codigo do imovel</label>
+                            <input id="cod" name="cod" type="text" placeholder="Código">
+                        </div>
+                        <div>
+                            <label for="tipo">Tipo do imovel</label>
+                            <select id="tipo" name="tipo" required>
+                                <option value="">Selecione...</option>
+                                <option>Casa</option>
+                                <option>Apartamento </option>
+                                <option>Sala Comercial</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="qnt">Quartos</label>
+                            <input id="qnt" name="qnt" type="number" min="0" placeholder="0">
+                        </div>
+                        <div>
+                            <label for="qnt">Banheiros</label>
+                            <input id="qnt" name="qnt" type="number" min="0" placeholder="0">
+                        </div>
+                        <div>
+                            <label for="qnt">Vaga de garagem</label>
+                            <select id="qnt" name="qnt" required>
+                                <option value="">Selecione...</option>
+                                <option>Sim</option>
+                                <option>Não </option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="endereco">Endereço</label>
+                            <input id="endereco" name="endereco" type="text" placeholder="Rua, nº, complemento">
+                        </div>
+                        <div>
+                            <label for="preco">Valor do aluguel (R$) </label>
+                            <input id="preco" name="preco" type="number" step="0.01" min="0" placeholder="0,00" required>
+                        </div>
+                        <div>
+                            <label for="tipo">Status</label>
+                            <select id="tipo" name="tipo" required>
+                                <option value="">Selecione...</option>
+                                <option>Disponível</option>
+                                <option>Alugado </option>
+                                <option>Manutenção</option>
+                            </select>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="pet" name="pet" value="pet">
+                            <label for="pet">Aceita pet?</label>
+                        </div>
+                    <p>
+                        <button class="btn" type="submit">Salvar</button>
+                        <button class="btn sec" type="reset">Limpar</button>
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            @2025 Site do Senac
+        </div>
+    </footer>
+</body>
+</html>
